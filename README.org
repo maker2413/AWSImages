@@ -1,0 +1,4 @@
+#+TITLE: AWS Images
+
+This repository contains the packer and scripts I have written to create golden
+images in my AWS sandbox environment: https://github.com/maker2413/AWSImages.
